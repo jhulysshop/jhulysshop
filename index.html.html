@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lindura Íntima ✨ Ropa Interior Femenina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --rosa: #e91e63;
+            --rosa-claro: #fce4ec;
+            --beige: #faf6f0;
+            --café: #5d4037;
+        }
+
+        body {
+            background-color: var(--beige);
+            color: var(--café);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--rosa) 0%, #f48fb1 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        nav {
+            background: white;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+
+        nav a {
+            color: var(--café);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--rosa);
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 2.5rem;
+            color: var(--rosa);
+        }
+
+        .bienvenida {
+            text-align: center;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .producto-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+            transition: transform 0.3s ease;
+        }
+
+        .producto-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .producto-imagen {
+            width: 100%;
+            height: 300px;
+            background: #f8f8f8;
+            overflow: hidden;
+        }
+
+        .producto-imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .producto-info {
+            padding: 1.5rem;
+        }
+
+        .producto-nombre {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .producto-descripcion {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .producto-precio {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--rosa);
+            margin-bottom: 1rem;
+        }
+
+        .btn-pedir {
+            display: block;
+            width: 100%;
+            background: #25D366;
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn-pedir:hover {
+            background: #1da851;
+        }
+
+        .contacto {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .btn-whatsapp-fijo {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+
+        .btn-whatsapp-fijo:hover {
+            transform: scale(1.1);
+        }
+
+        footer {
+            background: var(--café);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.5rem; }
+            .productos-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<a href="https://wa.me/59177794701?text=¡Hola! 🌸 Me interesa ver más productos de Lindura Íntima" 
+   target="_blank" class="btn-whatsapp-fijo">💬</a>
+
+<header>
+    <h1>🌸 Lindura Íntima</h1>
+    <p>Ropa interior femenina — Calidad y comodidad ✨ Entregas en Cochabamba</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio" class="bienvenida">
+    <h2>✨ Bienvenida</h2>
+    <p>¡Hola preciosas! 💖 En Lindura Íntima encontrarás ropa interior de primera calidad, suave y cómoda para ti. Trabajamos con marcas reconocidas y fardos seleccionados. Entregas en toda Cochabamba 🏍️✨</p>
+</section>
+
+<section id="catalogo">
+    <h2>🛍️ Nuestro Catálogo</h2>
+    
+    <div class="productos-grid">
+        <!-- Producto 1 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto1.jpg" alt="Panty Santa's Little Helper negra">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Santa's Little Helper — Panty negra</h3>
+                <p class="producto-descripcion">Suave, cómoda y con diseño elegante. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty negra 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto2.jpg" alt="Short deportivo negro con banda rosa">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Short deportivo — Negro con banda rosa</h3>
+                <p class="producto-descripcion">Material suave y cómodo. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir el short deportivo 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto3.jpg" alt="Panty negra con logo">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty — Negra</h3>
+                <p class="producto-descripcion">Clásica y cómoda. Elástico con logo. Talla única.</p>
+                <p class="producto-precio">Bs 18</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty negra 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 4 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto4.jpg" alt="Short deportivo color plomo">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Short deportivo — Banda ancha elástica color plomo</h3>
+                <p class="producto-descripcion">Sin costuras, cómodo y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir el Short Deportivo 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 5 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto5.jpg" alt="Panty Calvin Klein negra">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty clásica Calvin Klein</h3>
+                <p class="producto-descripcion">Banda blanca con el nombre repetido. Cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty Calvin Klein 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 6 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto6.jpg" alt="Panty Pink Victoria's Secret turquesa">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty Pink Victoria's Secret — Turquesa</h3>
+                <p class="producto-descripcion">Banda de encaje delicado. Cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty Pink Victoria's Secret 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 7 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto7.jpg" alt="Panty Pink Victoria's Secret blanca">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty Pink Victoria's Secret — Blanco crema</h3>
+                <p class="producto-descripcion">Con encaje delicado. Cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty Pink crema 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 8 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto8.jpg" alt="Panty encaje rosa Victoria's Secret">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty de Encaje Victoria's Secret — Rosa</h3>
+                <p class="producto-descripcion">Diseño especial con cordones cruzados. Talla única.</p>
+                <p class="producto-precio">Bs 25</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty de encaje rosada 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 9 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto9.jpg" alt="Panty sin costura color piel">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty sin costuras — Color piel/beige</h3>
+                <p class="producto-descripcion">Sin costuras, cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 18</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty sin costura 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 10 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto10.jpg" alt="Panty estampado abstracto">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty sin costuras — Diseño abstracto</h3>
+                <p class="producto-descripcion">Tonos turquesa, azul y naranja dorado. Sin costuras. Talla única.</p>
+                <p class="producto-precio">Bs 25</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty de diseño abstracto 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 11 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto11.jpg" alt="Panty clásica Calvin Klein azul marino">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty clásica Calvin Klein — Azul marino</h3>
+                <p class="producto-descripcion">Banda blanca con logo repetido. Cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty clásica Calvin Klein 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 12 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto12.jpg" alt="Panty sin costura color terracota">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty sin costuras — Color terracota</h3>
+                <p class="producto-descripcion">Sin costuras, cómoda y suave. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty terracota 🛍️" 
+                   target="_blank" class="btn-pedir">🛒 Pedir por WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- Producto 13 -->
+        <div class="producto-card">
+            <div class="producto-imagen">
+                <img src="producto13.jpg" alt="Panty de encaje rosa suave">
+            </div>
+            <div class="producto-info">
+                <h3 class="producto-nombre">Panty de encaje — Rosa suave</h3>
+                <p class="producto-descripcion">Encaje floral delicado, corte cómodo. Talla única.</p>
+                <p class="producto-precio">Bs 20</p>
+                <a href="https://wa.me/59177794701?text=¡Hola! Quiero pedir la Panty
